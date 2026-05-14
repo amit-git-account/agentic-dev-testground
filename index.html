@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Agentic Dev & TestGround</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <div class="nav-logo">
+        <span class="logo-icon">⬡</span>
+        <span class="logo-text">Agentic<span class="accent">Dev</span></span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#testground">TestGround</a></li>
+        <li><a href="#stack">Stack</a></li>
+        <li><a href="#cta" class="nav-cta">Get Started</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="about">
+    <div class="hero-bg">
+      <div class="grid-overlay"></div>
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="badge">
+        <span class="badge-dot"></span> Now in Public Beta
+      </div>
+      <h1 class="hero-title">
+        Build Smarter with<br />
+        <span class="gradient-text">Agentic Development</span>
+      </h1>
+      <p class="hero-sub">
+        A next-generation platform where AI agents write, test, and iterate on your code —
+        powered by <strong>TestGround</strong>, our real-time sandboxed execution environment.
+      </p>
+      <div class="hero-actions">
+        <a href="#testground" class="btn btn-primary">
+          <span>Explore TestGround</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#features" class="btn btn-ghost">See Features</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">10×</span>
+          <span class="stat-label">Faster Iteration</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">99.9%</span>
+          <span class="stat-label">Sandbox Uptime</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">500+</span>
+          <span class="stat-label">Agent Templates</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-terminal">
+      <div class="terminal-bar">
+        <span class="dot red"></span>
+        <span class="dot yellow"></span>
+        <span class="dot green"></span>
+        <span class="terminal-title">testground · agent-runner</span>
+      </div>
+      <div class="terminal-body">
+        <div class="t-line"><span class="t-prompt">$</span> agentic init my-project</div>
+        <div class="t-line t-out">✔ Scaffolding project structure...</div>
+        <div class="t-line t-out">✔ Spinning up sandbox environment</div>
+        <div class="t-line t-out">✔ Connecting AI agent cluster</div>
+        <div class="t-line"><span class="t-prompt">$</span> agentic run --test --watch</div>
+        <div class="t-line t-info">⚡ Agent: Analyzing codebase...</div>
+        <div class="t-line t-info">⚡ Agent: Writing unit tests (12/12)</div>
+        <div class="t-line t-success">✔ All tests passed in 0.84s</div>
+        <div class="t-line t-info">⚡ Agent: Optimising bundle size...</div>
+        <div class="t-line t-success">✔ Bundle reduced by 34%</div>
+        <div class="t-line blink-cursor"><span class="t-prompt">$</span> <span class="cursor">▌</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Core Capabilities</p>
+        <h2 class="section-title">Everything you need to ship faster</h2>
+        <p class="section-desc">Agentic Dev combines autonomous coding agents with a powerful testing runtime so your team ships with confidence.</p>
+      </div>
+      <div class="features-grid">
+
+        <div class="feature-card card-glow">
+          <div class="feature-icon" style="--ic:#6c63ff">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          </div>
+          <h3>Autonomous Agents</h3>
+          <p>Deploy specialised AI agents for writing, refactoring, reviewing, and documenting code — all orchestrated automatically.</p>
+          <ul class="feature-list">
+            <li>Multi-agent orchestration</li>
+            <li>Context-aware code generation</li>
+            <li>Self-healing pipelines</li>
+          </ul>
+        </div>
+
+        <div class="feature-card card-glow">
+          <div class="feature-icon" style="--ic:#00d4aa">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/><path d="M6 8l3 3-3 3M11 14h6"/></svg>
+          </div>
+          <h3>TestGround Sandbox</h3>
+          <p>A fully isolated, zero-config execution environment that spins up in milliseconds. Test any language, any framework.</p>
+          <ul class="feature-list">
+            <li>Instant environment spin-up</li>
+            <li>Parallel test execution</li>
+            <li>Reproducible builds</li>
+          </ul>
+        </div>
+
+        <div class="feature-card card-glow">
+          <div class="feature-icon" style="--ic:#ff6b6b">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          </div>
+          <h3>Real-Time Observability</h3>
+          <p>Stream live logs, traces, and metrics from every agent and test run. Debug with full context, no guessing.</p>
+          <ul class="feature-list">
+            <li>Distributed tracing</li>
+            <li>Live log streaming</li>
+            <li>Performance dashboards</li>
+          </ul>
+        </div>
+
+        <div class="feature-card card-glow">
+          <div class="feature-icon" style="--ic:#ffa94d">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+          </div>
+          <h3>CI/CD Integration</h3>
+          <p>Drop into any existing pipeline with native GitHub, GitLab, and Bitbucket support. Zero friction, instant value.</p>
+          <ul class="feature-list">
+            <li>GitHub Actions support</li>
+            <li>PR-level test reports</li>
+            <li>Automated rollbacks</li>
+          </ul>
+        </div>
+
+        <div class="feature-card card-glow">
+          <div class="feature-icon" style="--ic:#845ef7">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>Secure by Design</h3>
+          <p>Every sandbox is isolated with gVisor, secrets are encrypted at rest and in transit, and SOC 2 Type II certified.</p>
+          <ul class="feature-list">
+            <li>gVisor isolation</li>
+            <li>End-to-end encryption</li>
+            <li>SOC 2 Type II</li>
+          </ul>
+        </div>
+
+        <div class="feature-card card-glow">
+          <div class="feature-icon" style="--ic:#20c997">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          </div>
+          <h3>Open API & SDK</h3>
+          <p>Integrate with your own tools using our REST API and typed SDKs for TypeScript, Python, Go, and Rust.</p>
+          <ul class="feature-list">
+            <li>REST & WebSocket APIs</li>
+            <li>4 official SDKs</li>
+            <li>Webhook support</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTGROUND SPOTLIGHT -->
+  <section class="testground-section" id="testground">
+    <div class="container">
+      <div class="tg-wrapper">
+        <div class="tg-content">
+          <p class="section-label">TestGround</p>
+          <h2 class="section-title">Your code's proving ground</h2>
+          <p class="section-desc" style="text-align:left;">
+            TestGround is the execution layer of Agentic Dev — a sandboxed, ephemeral runtime
+            where your agents iterate freely without ever touching production.
+          </p>
+          <div class="tg-steps">
+            <div class="step">
+              <div class="step-num">01</div>
+              <div class="step-body">
+                <h4>Define Your Environment</h4>
+                <p>Specify your runtime, dependencies, and env variables. TestGround clones the exact state in under 200ms.</p>
+              </div>
+            </div>
+            <div class="step">
+              <div class="step-num">02</div>
+              <div class="step-body">
+                <h4>Agent Runs & Iterates</h4>
+                <p>Your AI agent executes code, reads output, patches failures, and reruns — autonomously, in the sandbox.</p>
+              </div>
+            </div>
+            <div class="step">
+              <div class="step-num">03</div>
+              <div class="step-body">
+                <h4>Promote to Production</h4>
+                <p>When all checks pass, promote the verified artifact with one click or a single CLI command.</p>
+              </div>
+            </div>
+          </div>
+          <a href="#cta" class="btn btn-primary" style="margin-top:2rem;">
+            <span>Start for Free</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+        <div class="tg-visual">
+          <div class="tg-panel">
+            <div class="tg-panel-header">
+              <span class="panel-label">Agent Activity</span>
+              <span class="live-badge">● LIVE</span>
+            </div>
+            <div class="tg-events">
+              <div class="event event-run">
+                <span class="event-time">12:04:01</span>
+                <span class="event-tag run">RUN</span>
+                <span>Spawned sandbox #sg-4821</span>
+              </div>
+              <div class="event event-info">
+                <span class="event-time">12:04:01</span>
+                <span class="event-tag info">INFO</span>
+                <span>Installing dependencies (47 pkgs)</span>
+              </div>
+              <div class="event event-pass">
+                <span class="event-time">12:04:03</span>
+                <span class="event-tag pass">PASS</span>
+                <span>Unit tests · 84/84 passed</span>
+              </div>
+              <div class="event event-warn">
+                <span class="event-time">12:04:04</span>
+                <span class="event-tag warn">WARN</span>
+                <span>Coverage 71% → target 80%</span>
+              </div>
+              <div class="event event-info">
+                <span class="event-time">12:04:05</span>
+                <span class="event-tag info">AGENT</span>
+                <span>Generating missing test cases...</span>
+              </div>
+              <div class="event event-pass">
+                <span class="event-time">12:04:07</span>
+                <span class="event-tag pass">PASS</span>
+                <span>Coverage 83% ✔ target met</span>
+              </div>
+              <div class="event event-pass">
+                <span class="event-time">12:04:08</span>
+                <span class="event-tag pass">PASS</span>
+                <span>Build artifact verified · ready</span>
+              </div>
+            </div>
+            <div class="tg-metrics">
+              <div class="metric">
+                <span class="metric-val">84/84</span>
+                <span class="metric-key">Tests</span>
+              </div>
+              <div class="metric">
+                <span class="metric-val">83%</span>
+                <span class="metric-key">Coverage</span>
+              </div>
+              <div class="metric">
+                <span class="metric-val">7.2s</span>
+                <span class="metric-key">Duration</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TECH STACK -->
+  <section class="stack-section" id="stack">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Tech Stack</p>
+        <h2 class="section-title">Built on battle-tested foundations</h2>
+      </div>
+      <div class="stack-grid">
+        <div class="stack-card"><span class="s-icon">🐍</span><span>Python</span></div>
+        <div class="stack-card"><span class="s-icon">⚙️</span><span>Rust</span></div>
+        <div class="stack-card"><span class="s-icon">🟦</span><span>TypeScript</span></div>
+        <div class="stack-card"><span class="s-icon">🐳</span><span>Docker</span></div>
+        <div class="stack-card"><span class="s-icon">☸️</span><span>Kubernetes</span></div>
+        <div class="stack-card"><span class="s-icon">🔥</span><span>WebAssembly</span></div>
+        <div class="stack-card"><span class="s-icon">🧠</span><span>OpenAI</span></div>
+        <div class="stack-card"><span class="s-icon">📡</span><span>gRPC</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section" id="cta">
+    <div class="cta-bg">
+      <div class="orb orb-cta1"></div>
+      <div class="orb orb-cta2"></div>
+    </div>
+    <div class="container">
+      <div class="cta-card">
+        <div class="cta-badge">Free tier · No credit card</div>
+        <h2 class="cta-title">Ready to build with agents?</h2>
+        <p class="cta-desc">Join thousands of developers shipping faster with Agentic Dev and TestGround.</p>
+        <div class="cta-form">
+          <input type="email" placeholder="your@email.com" class="cta-input" />
+          <button class="btn btn-primary cta-btn">Get Early Access</button>
+        </div>
+        <p class="cta-note">No spam. Unsubscribe any time.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="logo-icon">⬡</span>
+          <span class="logo-text">Agentic<span class="accent">Dev</span></span>
+          <p>Autonomous development, elevated.</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h5>Product</h5>
+            <a href="#">Features</a>
+            <a href="#">TestGround</a>
+            <a href="#">Pricing</a>
+            <a href="#">Changelog</a>
+          </div>
+          <div class="footer-col">
+            <h5>Developers</h5>
+            <a href="#">Documentation</a>
+            <a href="#">API Reference</a>
+            <a href="#">SDKs</a>
+            <a href="#">GitHub</a>
+          </div>
+          <div class="footer-col">
+            <h5>Company</h5>
+            <a href="#">About</a>
+            <a href="#">Blog</a>
+            <a href="#">Careers</a>
+            <a href="#">Contact</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 AgenticDev. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Security</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
